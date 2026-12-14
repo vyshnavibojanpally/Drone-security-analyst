@@ -35,3 +35,14 @@ export GEMINI_API_KEY=...        # optional: free key from Google AI Studio; app
 | `drone_agent/agent.py` | streaming orchestrator |
 | `drone_agent/analyst.py`, `llm.py` | Gemini summary, alert assessment, tool-calling Q&A |
 | `app.py` | Streamlit dashboard |
+
+---
+title: Drone Security Analyst
+emoji: 😻
+colorFrom: blue
+colorTo: pink
+sdk: static
+pinned: false
+---
+
+Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
