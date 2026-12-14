@@ -37,9 +37,7 @@ export GEMINI_API_KEY=...        # optional: free key from Google AI Studio; app
 | `app.py` | Streamlit dashboard |
 
 ---
-title: Drone Security Analyst
-emoji: 😻
-colorFrom: blue
+
 colorTo: pink
 sdk: static
 pinned: false
